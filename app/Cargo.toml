@@ -1,0 +1,16 @@
+[package]
+name = "minipc"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[dependencies]
+minicore = { version = "0.1.0", path = "../core" }
+rfd = "0.17.2"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tauri = "2.12.7"
+tokio = { version = "1.55.0", features = ["rt-multi-thread", "sync"] }
+
+[build-dependencies]
+tauri-build = "2.7.6"
